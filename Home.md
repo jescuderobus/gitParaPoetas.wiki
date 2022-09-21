@@ -3,7 +3,7 @@
 NO SUBIR ARCHIVOS QUE NO SEAN DE TEXTO AL REPOSITORIO
 
 
-- [Git para poetas](Git para poetas.md)
+- [Git para poetas](https://github.com/jescuderobus/gitParaPoetas/wiki/Git-para-poetas)
 - [Markdown para poetas]()
 - [svg para poetas]()
 - [unicode para poetas]()
