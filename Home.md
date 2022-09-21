@@ -1,4 +1,4 @@
-# metainformación para el repositorio
+metainformación para la gestión del repositorio
 
 NO SUBIR ARCHIVOS QUE NO SEAN DE TEXTO AL REPOSITORIO
 
