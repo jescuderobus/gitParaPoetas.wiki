@@ -60,3 +60,6 @@ ____
 •	Pull. Un pull consiste en la unión del fetch y del merge, esto es, recoge la información del repositorio remoto y luego mezcla tu trabajo en local con esta.
 
 
+***
+
+- https://apuntes.ml/reiniciar_git/
