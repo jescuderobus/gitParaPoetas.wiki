@@ -1,11 +1,11 @@
 Con los caracteres que se han añadido a unicode se pueden crear complejas historias.
 
-- ### https://unicode-table.com/
+- ### [unicode-table](https://unicode-table.com/)
 
   - Podemos encontrar una [lista completa de emojis](https://www.freecodecamp.org/news/all-emojis-emoji-list-for-copy-and-paste/) en las páginas de freeCodeCamp.
 
 
-- ### https://www.emojiphrasebook.com/
+- ### [emoji Phrasebook](https://www.emojiphrasebook.com/)
   - Dumbo 🎪🐘👂👂
   - Ratatouille 🐀🥘👨🏻‍🍳
   - We’ll Burn That Bridge When We Get to It  🧑‍🤝‍🧑🔥🌉👣
