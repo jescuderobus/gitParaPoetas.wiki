@@ -4,18 +4,28 @@ Las tareas que aqui se detallan te servirán para ir comprendiendo Git y todas s
 
 - Ver el video [¿Que es Git?](https://www.youtube.com/watch?v=jGehuhFhtnE) para conocer esta herramienta y sus posibilidades.
 
+- Git para poetas
+
+
+# día 1 - mi primer repositorio Git
+
 - Unas pocas REGLAS antes de empezar para que el uso de este repositorio sea provechoso:
   - Un contenido no debe borrarse si no se considera terminado.
-  - Siempre que podamos vamos a trabajar con texto Markdown, svg, etc... evitando subir ficheros binarios, si necesitaras imperiosamente una imagen referenciala, pero no abuses de esta práctica.
-  - En markdown-github para escribir poesias hay que usar la _ruptura blanda_, los versos se terminan con dos espacios en blanco. Así se visualizan correctamente en github.com.
+  - Siempre que podamos vamos a trabajar con texto Markdown, ficheros svg, caracteres unicode, notación latex, etc... evitando subir ficheros binarios al repositorio. 
+  - Si necesitaras imperiosamente una imagen jpg ó png referenciala desde la web, pero no abuses de esta práctica.
+  - Se ha elegido un tema de poesias canciones y cuentos para que todos podamos añadir contenido sin importar nuestros conocimientos de programación. En el caso de poesias hay que añadir dos espacios en blanco al final de cada verso para que se visualicen correctamente.
 
-- Instala Git, VS code y clona el repositorio a tu ordenador, te pueden resultar útiles las indicaciones que se ven en este [video](https://www.youtube.com/watch?v=XycExtQ31GE).
+- Crea una cuenta en github.com para colaborar en el equipo y configura el avatar con la imagen que has elegido para tu perfil de Teams.
 
+Antes de realizar los procesos de instalación mira este [video](https://www.youtube.com/watch?v=XycExtQ31GE). 
+- Instala Git en tu ordenador.
+- Instala VS code en tu ordenador.
+- clona el repositorio _Git para poetas_
 ```
 git clone https://github.com/jescuderobus/gitParaPoetas.git
 ```
 
-# día 1 - aprender Git
+# día 2 - aprender el vocabulario de Git
 
 - Aprender el vocabulario asociado a la herramienta: push, pull, commit, fetch, merge, clone, branch, checkout ...
   
@@ -27,7 +37,7 @@ git clone https://github.com/jescuderobus/gitParaPoetas.git
 - Añadir dos contenidos al repositorio (no tienen porque estar completos) y completar dos contenidos que ya estén.
 
 
-# día 2 - aprender Git (2)
+# día 3 - poblar de contenidos nuestro repositorio
 
 - (vuelves a hacer lo mismo que ayer) Añadir un contenido al repositorio (no tienen porque estar completos) y completar dos contenidos que ya estén. Así en apenas dos dias además de los 8-9 archivos originales habrá tres creados por tí y al menos 4 más con aportaciones tuyas.
 
@@ -36,7 +46,8 @@ git clone https://github.com/jescuderobus/gitParaPoetas.git
 - Debes encontrarte cómodo con subir código con VS code, ver como se trabaja en el editor, clonar el repositorio sin perder nada, entendiendo cuando se realiza el cambio de forma local y cuando de forma remota, y comprobar como aparecen los cambios en github.com.
 
 
-# día 3 - git log, git help (primeros comandos en CLI)
+# día 4 - git log, git help (primeros comandos en CLI)
+
 - Ya debes tener este repositorio instalado en tu ordenador, haber hecho un a contribución de tres ficheros nuevos de los que tu seas el iniciador, y haber trabajado en otros cuatro o cinco ficheros más. Durante los últimos dos días has estado trabajando en este proyecto. 
 
 - Vamos a abandonar la falsa seguridad que nos da el entorno gráfico, porque es verdad que nos oculta toda la complejidad de Git, pero tambien nos oculta toda su potencia.
@@ -56,7 +67,7 @@ git status
 ```
 observa cuidadosamente la salida de estos programas intentando entender la información que te aportan sobre la autoria de los distintos ficheros del proyecto.
 
-# dia 4 - git pull, git add, git commit, git push
+# dia 5 - git pull, git add, git commit, git push
 
 Una de las formas más habituales de trabajar es hacer un pull del repositorio al inicio de la jornada de trabajo y hacer un push cuando acabamos nuestra jornada.
 
@@ -77,18 +88,11 @@ git commit -m "comentario con los cambios realizados"
 git push
 ```
 
-
-# dia 5 - el branch meta
-
-- dedica el día a completar si te faltara alguna de las tareas de los días anteriores.
-
-- configura ru cuenta de github para que muestre un avatar personalizado, a ser posible el mismo que usas en Teams.
-
-- si ya viste los tutoriales que recomendé, aquí hay algunos en inglés a los que echarles un vistazo:
+### Xtra
+- Más video tutoriales
   - [Intro to Git (Rizèl Scarlett)](https://www.youtube.com/watch?v=RnVGwdcdsmk&t=2110s&ab_channel=ClassCentral)
   - [FCC - Git and GitHub for Beginners - Crash Course](https://www.youtube.com/watch?v=RGOj5yH7evk&ab_channel=freeCodeCamp.org)
   - [Git for Professionals Tutorial - Tools & Concepts for Mastering Version Control with Git](https://www.youtube.com/watch?v=Uszj_k0DGsg&ab_channel=freeCodeCamp.org)
-
 
 
 
