@@ -4,7 +4,8 @@ Las tareas que aqui se detallan te servirán para ir comprendiendo Git y todas s
 
 - Ver el video [¿Que es Git?](https://www.youtube.com/watch?v=jGehuhFhtnE) para conocer esta herramienta y sus posibilidades.
 
-- Git para poetas
+Lee los siguientes artículos
+- [Git para poetas](https://www.freecodecamp.org/espanol/news/subir-a-github-lo-suficientemente-simple-para-poetas/)
 
 
 # día 1 - mi primer repositorio Git
