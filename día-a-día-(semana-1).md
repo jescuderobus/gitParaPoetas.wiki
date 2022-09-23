@@ -30,9 +30,11 @@ git clone https://github.com/jescuderobus/gitParaPoetas.git
 - Aprender el vocabulario asociado a la herramienta: push, pull, commit, fetch, merge, clone, branch, checkout ...
   
 - Seguir completamente alguno de los multiples tutoriales que hay en la web para empezar con Git:
+  - [Git & Github for poets](https://thecodingtrain.com/tracks/git-github-for-poets) (PREFERIDO, es de 2016 pero merece la pena)
+  - [Tutorial de píldoras informáticas](https://www.youtube.com/watch?v=ANF1X42_ae4&list=PLU8oAlHdN5BlyaPFiNQcV0xDqy0eR35aU) (recomendado)
   - [Tutorial de Lucas Moy](https://www.youtube.com/watch?v=CK5ZcKZsMRs)
   - [Tutorial de Hola Mundo](https://www.youtube.com/watch?v=VdGzPZ31ts8)
-  - [Tutorial de píldoras informáticas](https://www.youtube.com/watch?v=ANF1X42_ae4&list=PLU8oAlHdN5BlyaPFiNQcV0xDqy0eR35aU) (preferido)
+
 
 - Añadir dos contenidos al repositorio (no tienen porque estar completos) y completar dos contenidos que ya estén.
 
