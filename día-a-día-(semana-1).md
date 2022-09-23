@@ -82,6 +82,8 @@ git push
 
 - dedica el día a completar si te faltara alguna de las tareas de los días anteriores.
 
+- configura ru cuenta de github para que muestre un avatar personalizado, a ser posible el mismo que usas en Teams.
+
 - si ya viste los tutoriales que recomendé, aquí hay algunos en inglés a los que echarles un vistazo:
   - [Intro to Git (Rizèl Scarlett)](https://www.youtube.com/watch?v=RnVGwdcdsmk&t=2110s&ab_channel=ClassCentral)
   - [FCC - Git and GitHub for Beginners - Crash Course](https://www.youtube.com/watch?v=RGOj5yH7evk&ab_channel=freeCodeCamp.org)
