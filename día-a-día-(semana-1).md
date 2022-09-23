@@ -6,6 +6,7 @@ Las tareas que aqui se detallan te servirán para ir comprendiendo Git y todas s
 
 Lee los siguientes artículos
 - [Git para poetas](https://www.freecodecamp.org/espanol/news/subir-a-github-lo-suficientemente-simple-para-poetas/)
+- [A poets guide to Git](https://writerly.dev/)
 
 
 # día 1 - mi primer repositorio Git
