@@ -1,13 +1,12 @@
-Aquí está toda la información necesaria para ir descubriendo Git y sus posibilidades. Funciona como una serie de tareas que tendrás que ir realizando cada día.
+Las tareas que aqui se detallan te servirán para ir comprendiendo Git y todas sus posibilidades. En la semana 1 exploramos el funcionamiento básico.
 
 # día 0 - entender Git
 
 - Ver el video [¿Que es Git?](https://www.youtube.com/watch?v=jGehuhFhtnE) para conocer esta herramienta y sus posibilidades.
 
-  
-- Unas pocas reglas antes de empezar para que el uso de este repositorio sea provechoso:
+- Unas pocas REGLAS antes de empezar para que el uso de este repositorio sea provechoso:
   - Un contenido no debe borrarse si no se considera terminado.
-  - Siempre que podamos vamos a trabajar con texto Markdown, svg, etc... evitando subir ficheros binarios.
+  - Siempre que podamos vamos a trabajar con texto Markdown, svg, etc... evitando subir ficheros binarios, si necesitaras imperiosamente una imagen referenciala, pero no abuses de esta práctica.
   - En markdown-github para escribir poesias hay que usar la _ruptura blanda_, los versos se terminan con dos espacios en blanco. Así se visualizan correctamente en github.com.
 
 - Instala Git, VS code y clona el repositorio a tu ordenador, te pueden resultar útiles las indicaciones que se ven en este [video](https://www.youtube.com/watch?v=XycExtQ31GE).
@@ -23,7 +22,7 @@ git clone https://github.com/jescuderobus/gitParaPoetas.git
 - Seguir completamente alguno de los multiples tutoriales que hay en la web para empezar con Git:
   - [Tutorial de Lucas Moy](https://www.youtube.com/watch?v=CK5ZcKZsMRs)
   - [Tutorial de Hola Mundo](https://www.youtube.com/watch?v=VdGzPZ31ts8)
-  - [Tutorial de pildoras informáticas](https://www.youtube.com/watch?v=ANF1X42_ae4&list=PLU8oAlHdN5BlyaPFiNQcV0xDqy0eR35aU) (preferido)
+  - [Tutorial de píldoras informáticas](https://www.youtube.com/watch?v=ANF1X42_ae4&list=PLU8oAlHdN5BlyaPFiNQcV0xDqy0eR35aU) (preferido)
 
 - Añadir dos contenidos al repositorio (no tienen porque estar completos) y completar dos contenidos que ya estén.
 
@@ -34,7 +33,7 @@ git clone https://github.com/jescuderobus/gitParaPoetas.git
 
 - Termina de visualizar los videos que sugerimos el día de ayer, no continues a los días siguientes hasta que hayas completado la visualización de al menos uno de los tres sugeridos.
 
-- Debes encontrarte cómodo con subir código con VS code, ver como se trabaja en el editor, y comprobar como aparecen los cambios en github.com.
+- Debes encontrarte cómodo con subir código con VS code, ver como se trabaja en el editor, clonar el repositorio sin perder nada, entendiendo cuando se realiza el cambio de forma local y cuando de forma remota, y comprobar como aparecen los cambios en github.com.
 
 
 # día 3 - git log, git help (primeros comandos en CLI)
@@ -83,7 +82,14 @@ git push
 
 - dedica el día a completar si te faltara alguna de las tareas de los días anteriores.
 
-- este repositorio tiene una rama dedicada a documentar y ampliar las tecnologías que se usan en él, explóralo en: https://github.com/jescuderobus/gitParaPoetas/tree/meta 
+- si ya viste los tutoriales que recomendé, aquí hay algunos en inglés a los que echarles un vistazo:
+  - [Intro to Git (Rizèl Scarlett)](https://www.youtube.com/watch?v=RnVGwdcdsmk&t=2110s&ab_channel=ClassCentral)
+  - [FCC - Git and GitHub for Beginners - Crash Course](https://www.youtube.com/watch?v=RGOj5yH7evk&ab_channel=freeCodeCamp.org)
+  - [Git for Professionals Tutorial - Tools & Concepts for Mastering Version Control with Git](https://www.youtube.com/watch?v=Uszj_k0DGsg&ab_channel=freeCodeCamp.org)
+
+
+
+
 
 
 
