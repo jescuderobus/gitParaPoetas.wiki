@@ -92,11 +92,12 @@ git commit -m "comentario con los cambios realizados"
 git push
 ```
 
-### Xtra
+## Xtra
 - Más video tutoriales
   - [Intro to Git (Rizèl Scarlett)](https://www.youtube.com/watch?v=RnVGwdcdsmk&t=2110s&ab_channel=ClassCentral)
   - [FCC - Git and GitHub for Beginners - Crash Course](https://www.youtube.com/watch?v=RGOj5yH7evk&ab_channel=freeCodeCamp.org)
   - [Git for Professionals Tutorial - Tools & Concepts for Mastering Version Control with Git](https://www.youtube.com/watch?v=Uszj_k0DGsg&ab_channel=freeCodeCamp.org)
+  - [Curso de Git de makigas](https://www.youtube.com/watch?v=jSJ8xhKtfP4&list=PLTd5ehIj0goMCnj6V5NdzSIHBgrIXckGU&ab_channel=makigas%3Atutorialesdeprogramaci%C3%B3n)
 
 
 
