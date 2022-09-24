@@ -12,4 +12,6 @@ Con los caracteres que se han añadido a unicode se pueden crear complejas histo
   - Take Time to Smell the Roses 🎬⏰2️⃣👃🌹🌹
   - The Best of Both Worlds 🏆↪️🌍🌍
 
+- ### :sparkles: :chicken: :car: :bus: :train: 
+
 - ### Los miserables
