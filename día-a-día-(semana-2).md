@@ -14,8 +14,18 @@ El poeta se ha dado cuenta de que aunque un repositorio git sólo debe contener 
 
 # día 2 - sabores de Markdown
 
-# dia 3 - matemáticas, fechas, emojis y otras funcionalidades 
+- busca información sobre los que son los Markdown flavors
+- intenta buscar alguno que funcione en VS code pero no en Github
+
+# dia 3 - matemáticas, fechas, emojis, sirenas y otras rarezas
+
+- vamos a completar el fichero de formulas matemáticas, añade tres o cuatro fórmulas
+- creemos la cronología de vida de Elio Antonio de Nebrija, según el fichero de muestra
+- explora los nombres reales de algunos emojis
+- crea un gráfico/diagrama con mermaid
 
 # dia 4 - serverless Markdown
 
-# dia 5 - documentación de proyectos
+- showdownjs.com
+
+# dia 5 - wikipedia, wikimedia el mayor proyecto en markdown
