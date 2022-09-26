@@ -14,8 +14,8 @@ El poeta se ha dado cuenta de que aunque un repositorio git sólo debe contener 
 
 # día 2 - sabores de Markdown
 
-# dia 3 - otras funcionalidades
+# dia 3 - matemáticas, fechas, emojis y otras funcionalidades 
 
 # dia 4 - serverless Markdown
 
-# dia 5 - documentacion de proyectos
+# dia 5 - documentación de proyectos
