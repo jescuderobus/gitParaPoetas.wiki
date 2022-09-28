@@ -28,4 +28,12 @@ El poeta se ha dado cuenta de que aunque un repositorio git sólo debe contener 
 
 - showdownjs.com
 
-# dia 5 - wikipedia, wikimedia el mayor proyecto en markdown
+# dia 5 - gestión del conocimiento
+
+- Formatos libres vs. formatos propietarios
+- investiga que es obsidian, una herramienta para la gestión del conocimiento personal
+- mundo wiki, docuwiki, wikimedia, wikis en sharepoint, wikis en redmine
+- wikipedia, 
+     - create una vuenta en wikipedia
+     - retoca un par de páginas de la wikipedia
+     - la importanca de las referencias
