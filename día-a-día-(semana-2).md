@@ -34,6 +34,6 @@ El poeta se ha dado cuenta de que aunque un repositorio git sólo debe contener 
 - investiga que es obsidian, una herramienta para la gestión del conocimiento personal
 - mundo wiki, docuwiki, wikimedia, wikis en sharepoint, wikis en redmine
 - wikipedia, 
-     - create una vuenta en wikipedia
+     - create una cuenta en wikipedia
      - retoca un par de páginas de la wikipedia
      - la importanca de las referencias
