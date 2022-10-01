@@ -2,7 +2,7 @@
 
 
 # dia 1 - logo sonoro Wikipedia
-- https://soundlogo.wikimedia.org/es/?noredirect=es-MX
+- [participar en el concurso logo sonoro de la Wikipedia](https://soundlogo.wikimedia.org/es/?noredirect=es-MX)
 - uso de javascript para la creación del logo sonoro
 - configuración del ordenador para grabar el logo sonoro.
 
