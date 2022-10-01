@@ -16,7 +16,7 @@
 - Re-escribimos una canción, un poema ó un cuento
 - Nueva sección "cosasDichas" que contiene:
    - frases y/ refranes.
-   - traducción de expresiones.
+   - [traducción de expresiones](https://www.youtube.com/watch?v=x94nSiFUlyk&list=PLVc9hFgMqW6dnzfdz2eMZkoWVJOAYwpE6&ab_channel=Nachter).
 - (es una tarea que durará varias semanas hasta tener una cantidad apreciable de contenido)
 
 # dia 4 - logo sonoro Wikipedia
