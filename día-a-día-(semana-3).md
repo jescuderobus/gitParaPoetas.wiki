@@ -17,6 +17,7 @@
 - Nueva sección "cosasDichas" que contiene:
    - frases y/ refranes.
    - traducción de expresiones.
+- (es una tarea que durará varias semanas hasta tener una cantidad apreciable de contenido)
 
 # dia 4 - logo sonoro Wikipedia
 - retomamos la tarea del dia 1 con todo lo aprendido
