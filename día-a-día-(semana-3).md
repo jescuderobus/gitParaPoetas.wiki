@@ -7,7 +7,7 @@
 - configuración del ordenador para grabar el logo sonoro.
 
 
-# dia 2 - extensiones de markdown: geojson, topojson, marp, svg
+# dia 2 - extensiones de markdown: geojson, topojson, marp, svg, markmap
 - Asignamos extensión por branches
 - (es una tarea que durará varias semanas hasta reincorporar la rama al main)
 
@@ -22,9 +22,10 @@
 # dia 4 - logo sonoro Wikipedia
 - retomamos la tarea del dia 1 con todo lo aprendido
 - encuentros en la tercera fase
+- ¿Derechos de autor para 5 notas?
 
 # dia 5 - la Enciclopedia Apócrifa
-
-- https://www.apocrypha.ovh/wiki/Tabla_peri%C3%B3dica
+- Enciclopedia Apócrifa, la heredera de la frikipedia
+- [Tabla periódica de los elementos](https://www.apocrypha.ovh/wiki/Tabla_peri%C3%B3dica)
 
 
