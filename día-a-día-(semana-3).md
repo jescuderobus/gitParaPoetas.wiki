@@ -7,7 +7,7 @@
 - configuración del ordenador para grabar el logo sonoro.
 
 
-# dia 2 - extensiones de markdown: geojson, topojson, marp, svg, markmap
+# dia 2 - extensiones de markdown: geojson, topojson, marp, svg, markmap ...
 - Asignamos extensión por branches
 - (es una tarea que durará varias semanas hasta reincorporar la rama al main)
 
