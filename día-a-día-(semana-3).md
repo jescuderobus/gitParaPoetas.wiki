@@ -1,0 +1,29 @@
+
+
+
+# dia 1 - logo sonoro Wikipedia
+- https://soundlogo.wikimedia.org/es/?noredirect=es-MX
+- uso de javascript para la creación del logo sonoro
+- configuración del ordenador para grabar el logo sonoro.
+
+
+# dia 2 - extensiones de markdown: geojson, topojson, marp, svg
+- Asignamos extensión por branches
+- (es una tarea que durará varias semanas hasta reincorporar la rama al main)
+
+# dia 3 - Interludio poético
+- Escribe una canción, un poema ó un cuento
+- Re-escribimos una canción, un poema ó un cuento
+- Nueva sección "cosasDichas" que contiene:
+   - frases y/ refranes.
+   - traducción de expresiones.
+
+# dia 4 - logo sonoro Wikipedia
+- retomamos la tarea del dia 1 con todo lo aprendido
+- encuentros en la tercera fase
+
+# dia 5 - la Enciclopedia Apócrifa
+
+- https://www.apocrypha.ovh/wiki/Tabla_peri%C3%B3dica
+
+
