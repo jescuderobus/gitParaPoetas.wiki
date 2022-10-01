@@ -1,5 +1,4 @@
-
-
+Esta semana vamos a continuar explorando las posibilidades de markdown, seguir creando contenido para el repositorio, aprender sobre el uso y manejo de Branch y explorar algunos conceptos sobre la Wikipedia.
 
 # dia 1 - logo sonoro Wikipedia
 - [participar en el concurso logo sonoro de la Wikipedia](https://soundlogo.wikimedia.org/es/?noredirect=es-MX)
