@@ -24,8 +24,10 @@ Esta semana vamos a continuar explorando las posibilidades de markdown, seguir c
 - encuentros en la tercera fase
 - ¿Derechos de autor para 5 notas?
 
-# dia 5 - la Enciclopedia Apócrifa
-- Enciclopedia Apócrifa, la heredera de la frikipedia
-- [Tabla periódica de los elementos](https://www.apocrypha.ovh/wiki/Tabla_peri%C3%B3dica)
+# dia 5 - [el pianillo de la cabra](https://www.youtube.com/watch?v=VV2wTGgqDT4)
+- Completar el proyecto del FCC Build a Piano (ojo que las teclas negras no existen)
+- Dotar de sonido a las teclas usando mp3
+- Dotar de sonido a las teclas usando una onda senoidal.
+
 
 
