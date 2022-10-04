@@ -2,12 +2,13 @@ Esta semana vamos a continuar explorando las posibilidades de markdown, seguir c
 
 # dia 1 - logo sonoro Wikipedia
 - [participar en el concurso logo sonoro de la Wikipedia](https://soundlogo.wikimedia.org/es/?noredirect=es-MX)
-- uso de javascript para la creación del logo sonoro
-- configuración del ordenador para grabar el logo sonoro.
+- uso de javascript para la creación del logo sonoro, reproducción de ondas sonoras.
+- configuración del ordenador para grabar el logo sonoro.(audacity,mp3DirectCut)
 
 
 # dia 2 - extensiones de markdown: geojson, topojson, marp, svg, markmap ...
-- Asignamos extensión por branches
+- Asignamos extensión por branches.
+- El contenido del proyecto debe tener un archivo guía donde se cuenten las ideas fundamentales y una coleccón de objetos representativos.
 - (es una tarea que durará varias semanas hasta reincorporar la rama al main)
 
 # dia 3 - Interludio poético
