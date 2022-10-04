@@ -8,7 +8,7 @@ Esta semana vamos a continuar explorando las posibilidades de markdown, seguir c
 
 # dia 2 - extensiones de markdown: geojson, topojson, marp, svg, markmap ...
 - Asignamos extensión por branches.
-- El contenido del proyecto debe tener un archivo guía donde se cuenten las ideas fundamentales y una coleccón de objetos representativos.
+- El contenido del proyecto debe tener un archivo guía donde se cuenten las ideas fundamentales y una colección de ejemplos representativos que ilustren claramente cómo funciona esa tecnología.
 - (es una tarea que durará varias semanas hasta reincorporar la rama al main)
 
 # dia 3 - Interludio poético
