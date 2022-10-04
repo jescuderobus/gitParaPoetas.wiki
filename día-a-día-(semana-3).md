@@ -10,6 +10,17 @@ Esta semana vamos a continuar explorando las posibilidades de markdown, seguir c
 - Asignamos extensión por branches.
 - El contenido del proyecto debe tener un archivo guía donde se cuenten las ideas fundamentales y una colección de ejemplos representativos que ilustren claramente cómo funciona esa tecnología.
 - (es una tarea que durará varias semanas hasta reincorporar la rama al main)
+- Los branch creados deben ser:
+```bash
+gitParaPoetas> git branch  
+* main (todos)
+  marp (Carmen)
+  mdcss (Belén)
+  svg (Lizeth)
+  topojson (Rubén)
+  geojson (Rubén)
+```
+Para que se vean los cambios en el repositorio hay que activar el upstream con una orden como ```git push --set-upstream origin mdcss```.
 
 # dia 3 - Interludio poético
 - Escribe una canción, un poema ó un cuento
