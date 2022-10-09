@@ -1,5 +1,7 @@
 # día 1 y día 2 - Audioguía de la exposición Nebrija
 
+- Envia un sonido a la Wikipedia para el logo sonoro - (Tarea semana pasada) 
+
 - Ajustar el css:
    - Las imágenes de portadas de libros no se visualizan correctamente.
    - Hay que subir un poco más el logo y evitar que se pegue con el nombre de la sala
@@ -18,7 +20,12 @@
 
 # día 3 - (festivo)
 
-# día 4 y día 5 - Reflexión sobre perfil profesional
+# día 4 - Hacktoberfest
+
+- https://hacktoberfest.com/about/
+- https://hacktoberfest-2022.vercel.app/
+
+# día 5 - Reflexión sobre perfil profesional
 
 - Construcción CV 
 
