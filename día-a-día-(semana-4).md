@@ -12,8 +12,19 @@
 
 - Verificar que se visualiza correctamante en un móvil.
 
+- ¿Sigue funcionando Apache cordova?
+
 (todos los cambios se llevarán al repositorio nebrija500)
 
-# día 4 y día 5 - Publicacion de una aplicación apk
+# día 3 - (festivo)
 
-- ¿Sigue funcionando Apache cordova?
+# día 4 y día 5 - Reflexión sobre perfil profesional
+
+- Construcción CV 
+
+- CORREO: 3 proyectos que debes hacer si eres programador
+- VIDEO: https://www.youtube.com/watch?v=K7TktHY0LWk
+
+- Página Web Personal en Github.
+
+
